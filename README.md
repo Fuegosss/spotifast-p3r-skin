@@ -53,6 +53,27 @@ Otros controles:
 | Rueda del mouse sobre la pantalla | Cambia el volumen |
 | Teclas `1`, `2` y `3` | Tamaño al 100, 150 o 200 % |
 
+## Compatibilidad con otras apps
+
+La skin está hecha y probada para **Spotifast**. Como `.wmz` es el formato de skins de Windows Media Player, otras apps que lo leen también podrían abrirla. **Ninguna de estas se ha probado con esta skin:**
+
+| App | Sistema | Estado |
+|---|---|---|
+| [Spotifast](https://github.com/crmne/spotifast) | Windows, macOS y Linux | Compatible |
+| [AmpMask](https://github.com/gpsn0w/AmpMask) | Windows | Sin probar |
+| [WebSkin Player](https://github.com/bugshotss/WMP-Web-Player) | Windows y macOS | Sin probar |
+| [Skinamp](https://github.com/RaresBaa/skinamp) | Windows y Linux | Sin probar |
+| [Wimp](https://github.com/BugzySleeps/wimp) | Linux | Sin probar |
+| [WMZ Player](https://github.com/AlbertSmit/wmz-player) | macOS | Sin probar |
+| [SkinPlayer](https://github.com/ajzz1234/skinplayer) | Android | Sin probar |
+| Windows Media Player Legacy | Windows anteriores a Windows 11 24H2 | Sin probar |
+
+- **Windows 11 24H2 o posterior:** Windows Media Player ya no admite skins [desde el 10 de noviembre de 2026](https://learn.microsoft.com/en-us/windows/win32/wmp/about-skins).
+- **Qué puede variar:** el botón 1, la rueda del mouse, las animaciones y la transparencia dependen de cada app.
+- Son proyectos de terceros, sin relación con esta skin.
+
+¿La probaste en alguna? [Cuéntalo en un issue](https://github.com/Fuegosss/spotifast-p3r-skin/issues) y actualizo la tabla.
+
 ## Problemas conocidos
 
 - **Se ve pixelada:** si en Windows usas una escala del 150 % o más, pon el tamaño de Spotifast en 1x y cambia el de la skin con las teclas.
