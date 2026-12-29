@@ -1,44 +1,74 @@
-# Skin P3R para Spotifast
+<h1 align="center">Skin P3R para Spotifast</h1>
 
-Skin para el mini reproductor de [Spotifast](https://github.com/crmne/spotifast), con forma de reproductor MP3 inspirado en Persona 3 Reload.
+<p align="center">Convierte el mini reproductor de <a href="https://github.com/crmne/spotifast">Spotifast</a> en un reproductor MP3 retro inspirado en Persona 3 Reload.</p>
 
-> **English:** Fan-made MP3 player skin for Spotifast's mini player. Download the `.wmz` from [Releases](../../releases/latest), drag it onto the Spotifast window and pick it in Settings.
+<p align="center">
+  <a href="https://github.com/Fuegosss/spotifast-p3r-skin/releases/latest"><img src="https://img.shields.io/github/v/release/Fuegosss/spotifast-p3r-skin?label=descargar&color=14a5a5" alt="Descargar la última versión"></a>
+  <img src="https://img.shields.io/badge/formato-.wmz-5b6b7b" alt="Formato .wmz">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-green" alt="Licencia MIT"></a>
+</p>
 
-**Proyecto fan no oficial.** Sin relación con ATLUS, SEGA, Spotify ni Spotifast.
+<p align="center"><img src="docs/vista-previa.png" width="820" alt="Reproductor MP3 metálico con pantalla LCD turquesa que muestra el título, el tiempo y el volumen"></p>
 
-![Vista previa](vista-previa.png)
+> **English:** Unofficial fan-made MP3 player skin for Spotifast's mini player, with a dot-matrix LCD, sinking buttons and three sizes. Download the `.wmz` from [Releases](https://github.com/Fuegosss/spotifast-p3r-skin/releases/latest), drag it onto the Spotifast window and pick it in Settings.
 
-## Instalar
+**Proyecto fan no oficial**, sin relación con ATLUS, SEGA, Spotify ni Spotifast.
 
-1. Descarga **`Persona-3-Reload-MP3.wmz`** desde [Releases](../../releases/latest).
+## Características
+
+- **Pantalla LCD de matriz de puntos** con título, tiempo, volumen y estado. Los títulos largos se desplazan solos.
+- **Saludo HELLO!** letra por letra al abrir el reproductor.
+- **Botones que se hunden** al pulsarlos y muestran su función en la pantalla.
+- **Luz de pantalla** que se atenúa cuando no lo usas.
+- **Acentos y japonés** con la misma letra de puntos.
+- **Tres tamaños:** 100, 150 y 200 %.
+
+## Instalación
+
+1. Descarga **`Persona-3-Reload-MP3.wmz`** desde [Releases](https://github.com/Fuegosss/spotifast-p3r-skin/releases/latest).
 2. Arrástralo a la ventana de Spotifast.
-3. Elígelo en Ajustes.
+3. Elígelo en **Ajustes**.
+
+No hace falta descomprimirlo.
 
 ## Controles
 
-Botones, de izquierda a derecha:
+Botones de la parte superior, de izquierda a derecha:
 
-1. Ventana completa
-2. Repetir la lista o el álbum
-3. Subir volumen
-4. Bajar volumen
-5. Canción anterior
-6. Canción siguiente
+| Botón | Función |
+|:---:|---|
+| 1 | Volver a la ventana completa |
+| 2 | Activar o desactivar repetir (lista o álbum) |
+| 3 | Subir volumen |
+| 4 | Bajar volumen |
+| 5 | Canción anterior |
+| 6 | Canción siguiente |
 
-- **Clic en la pantalla:** pausa o reproduce.
-- **Arrastrar el título:** cambia de canción.
-- **Rueda del mouse sobre la pantalla:** volumen.
-- **Teclas `1`, `2` y `3`:** tamaño al 100, 150 o 200 %.
+Otros controles:
 
-## Límites
+| Acción | Resultado |
+|---|---|
+| Clic en la pantalla | Pausa o reproduce |
+| Arrastrar el título | Cambia de canción |
+| Rueda del mouse sobre la pantalla | Cambia el volumen |
+| Teclas `1`, `2` y `3` | Tamaño al 100, 150 o 200 % |
 
-- Fijar la ventana encima se hace con clic derecho en el reproductor, no desde la skin.
-- Las zonas transparentes no dejan pasar el clic a la ventana de atrás.
-- Los títulos con letras que no tiene la fuente (por ejemplo, coreano) salen con letra normal.
+## Problemas conocidos
 
-## Licencia y créditos
+- **Se ve pixelada:** si en Windows usas una escala del 150 % o más, pon el tamaño de Spotifast en 1x y cambia el de la skin con las teclas.
+- **Fijar encima:** la skin no puede hacerlo; usa el clic derecho en el reproductor.
+- **Zonas transparentes:** el clic no pasa a la ventana de atrás.
+- **Letras que faltan en la fuente**, como el coreano: ese título sale con letra normal. Los emojis se omiten.
 
-- Código de la skin: [MIT](LICENSE). El `.wmz` es un ZIP, así que puedes abrirlo para verlo.
-- Imagen del reproductor: hecha por Fuegosss con ayuda de IA.
-- Fuente: DotGothic16, con licencia [SIL OFL](LICENSE-dotgothic16.txt).
-- Persona 3 Reload es marca de sus respectivos dueños.
+¿Encontraste otro fallo? [Abre un issue](https://github.com/Fuegosss/spotifast-p3r-skin/issues).
+
+## Contenido del archivo
+
+El `.wmz` es un ZIP con otro nombre. Dentro están el diseño (`persona3.wms`), el código (`persona3.js`) y las imágenes en los tres tamaños.
+
+## Créditos y licencia
+
+- **Código de la skin:** [MIT](LICENSE).
+- **Imagen del reproductor:** hecha por Fuegosss con ayuda de IA.
+- **Fuente:** DotGothic16, con licencia [SIL Open Font License](LICENSE-dotgothic16.txt).
+- Persona 3 Reload, Spotify y Spotifast son marcas o proyectos de sus respectivos dueños.
